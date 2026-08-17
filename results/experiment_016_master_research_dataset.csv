@@ -1,5 +1,12 @@
-experiment,environment,payoff_range,information,full_ne,partial_ne,merged_ne,monotonicity,retention,reduction,created,destroyed,mechanism
-006,General-sum,0-10,Full/Partial/Merged,7.44,3.53,1.92,97.0,25.8,74.2,,,Strategy-space restriction
-009,General-sum,0-100,Full/Partial/Merged,6.17,2.91,1.6,99.0,25.9,74.1,,,Strategy-space restriction
-010,Zero-sum,0-100,Full/Partial/Merged,3.72,1.65,0.98,97.0,26.3,73.7,,,Strategy-space restriction
-011,Common-interest,0-100,Full/Partial/Merged,8.95,4.6,2.39,100.0,26.7,73.3,,,Strategy-space restriction
+section,experiment,environment,payoff_range,information,full_ne,partial_ne,merged_ne,monotonicity,retention,reduction,full_total,merged_total,survived,destroyed,created,creation_destruction_ratio,created_by_contingent_deviation,mean_change,ci_95,cohens_d
+equilibrium_multiplicity,006,General-sum,0-10,Full/Partial/Merged,7.44,3.53,1.92,97.0,25.8,74.2,,,,,,,,,,
+equilibrium_multiplicity,009,General-sum,0-100,Full/Partial/Merged,6.17,2.91,1.6,99.0,25.9,74.1,,,,,,,,,,
+equilibrium_multiplicity,010,Zero-sum,0-100,Full/Partial/Merged,3.72,1.65,0.98,97.0,26.3,73.7,,,,,,,,,,
+equilibrium_multiplicity,011,Common-interest,0-100,Full/Partial/Merged,8.95,4.6,2.39,100.0,26.7,73.3,,,,,,,,,,
+equilibrium_fate,012,General-sum,0-100,Full/Merged,,,,,,,617,160,144,473,16,3.4,100.0,,,
+equilibrium_fate,012,Zero-sum,0-100,Full/Merged,,,,,,,372,98,85,287,13,4.5,100.0,,,
+equilibrium_fate,012,Common-interest,0-100,Full/Merged,,,,,,,895,239,231,664,8,1.2,100.0,,,
+full_to_merged_statistics,014,General-sum,0-100,Full/Merged,,,,,,,,,,,,,,-4.57,"[-5.008, -4.132]",-2.07
+full_to_merged_statistics,014,Zero-sum,0-100,Full/Merged,,,,,,,,,,,,,,-2.74,"[-3.145, -2.335]",-1.341
+full_to_merged_statistics,014,Common-interest,0-100,Full/Merged,,,,,,,,,,,,,,-6.56,"[-6.929, -6.191]",-3.526
+aggregate,016,All mechanism environments,0-100,Full/Merged,,,,,24.42,75.58,1884,497,460,1424,37,2.6,100.0,,,
