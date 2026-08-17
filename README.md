@@ -20,8 +20,8 @@ Information coarsening contracts both strategy space and deviation space. While 
 
 ## Experimental Program
 
-Experiments 006–016 investigate baseline information coarsening, non-monotonic exceptions, equilibrium creation and destruction, payoff-range robustness, zero-sum and common-interest environments, statistical effect sizes, and mechanism verification.
+Experiments 006â€“016 investigate baseline information coarsening, non-monotonic exceptions, equilibrium creation and destruction, payoff-range robustness, zero-sum and common-interest environments, statistical effect sizes, and mechanism verification.
 
 ## Status
 
-Independent computational research — working preprint.
+Independent computational research
