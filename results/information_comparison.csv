@@ -1,0 +1,3 @@
+information_structure,num_information_sets,num_p2_strategies,equilibrium_concept,num_equilibria,equilibrium_payoffs
+full,2,4,pure_nash,3,"[(3, 2), (3, 2), (2, 3)]"
+merged,1,2,pure_nash,2,"[(3, 2), (2, 3)]"

@@ -1,0 +1,5 @@
+experiment,environment,payoff_range,information,full_ne,partial_ne,merged_ne,monotonicity,retention,reduction,created,destroyed,mechanism
+006,General-sum,0-10,Full/Partial/Merged,7.44,3.53,1.92,97.0,25.8,74.2,,,Strategy-space restriction
+009,General-sum,0-100,Full/Partial/Merged,6.17,2.91,1.6,99.0,25.9,74.1,,,Strategy-space restriction
+010,Zero-sum,0-100,Full/Partial/Merged,3.72,1.65,0.98,97.0,26.3,73.7,,,Strategy-space restriction
+011,Common-interest,0-100,Full/Partial/Merged,8.95,4.6,2.39,100.0,26.7,73.3,,,Strategy-space restriction

@@ -1,0 +1,5 @@
+experiment,environment,full,partial,merged,monotonic
+006,General-sum 0–10,7.44,3.53,1.92,97.0
+009,General-sum 0–100,6.17,2.91,1.60,99.0
+010,Zero-sum,3.72,1.65,0.98,97.0
+011,Common-interest,8.95,4.60,2.39,100.0

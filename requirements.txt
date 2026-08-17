@@ -1,0 +1,2 @@
+# PERAS uses the Python standard library for its principal experiments.
+# Recommended Python version: 3.11+
