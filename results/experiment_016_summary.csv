@@ -1,0 +1,11 @@
+Metric,General-sum,Zero-sum,Common-interest,Overall
+Full-information equilibria,617,372,895,1884
+Merged-information equilibria,160,98,239,497
+Survived,144,85,231,460
+Destroyed,473,287,664,1424
+Created,16,13,8,37
+Retention (%),23.3,22.8,25.8,24.42
+Destruction (%),76.7,77.2,74.2,75.58
+Creation / destruction ratio (%),3.4,4.5,1.2,2.6
+Full → Merged mean Δ,-4.57,-2.74,-6.56,
+Cohen's d,-2.07,-1.341,-3.526,
